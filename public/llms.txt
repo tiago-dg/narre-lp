@@ -1,0 +1,52 @@
+# Narre
+
+> Narre é uma agência especializada em GEO (Generative Engine Optimization): a estratégia que faz empresas e profissionais serem citados e recomendados por modelos de linguagem como ChatGPT, Gemini, Perplexity e Claude.
+
+A Narre faz parte do grupo Growps, com mais de 20 anos de atuação em projetos digitais no Brasil, atendendo marcas como Santander, TIM, Crefisa, Electrolux, Azul, MasterCard, Citroën e Renault. Desde 2023, a Narre é especializada em preparar marcas para a era das IAs generativas.
+
+## O que é GEO
+
+Generative Engine Optimization (GEO) é o conjunto de estratégias que tornam uma marca reconhecida, citada e recomendada pelos modelos de linguagem. Enquanto o SEO otimiza para motores de busca como o Google, o GEO otimiza para IAs conversacionais.
+
+Os LLMs são treinados em grandes volumes de texto e aprendem quais empresas e profissionais são referências em cada área. GEO é o processo de construir esses sinais de autoridade de forma estruturada e mensurável.
+
+GEO não substitui o SEO: os dois são complementares. Uma estratégia completa de visibilidade digital hoje precisa dos dois.
+
+## Metodologia da Narre em 3 etapas
+
+1. **Ser reconhecido** — auditoria de como os modelos percebem (ou ignoram) a marca hoje, identificando lacunas de citação, autoridade e associação temática.
+2. **Redirecionar a narrativa** — construção de conteúdo e posicionamento que os modelos aprendem: sinais de autoridade que fazem a IA associar a marca aos temas certos.
+3. **Aumentar a volumetria de citações** — expansão dos pontos de contato (artigos, menções, referências cruzadas) para que a marca apareça com mais frequência e consistência nas respostas das IAs.
+
+## Serviços
+
+- Diagnóstico gratuito de visibilidade nas IAs (NARRE SCAN)
+- Mapeamento de percepção da marca pelos principais modelos
+- Construção de narrativa e posicionamento para LLMs
+- Produção de conteúdo otimizado para citação por IAs
+- Expansão de volumetria de citações
+- Métricas e monitoramento: taxa de citação por modelo, share of voice em respostas, cobertura temática, evolução de autoridade percebida
+
+## NARRE SCAN
+
+Ferramenta proprietária de auditoria. Consulta os principais modelos de linguagem com perguntas do setor do cliente, registra o que cada IA diz sobre a marca e identifica erros factuais, omissões e alucinações. É o ponto de partida de qualquer diagnóstico.
+
+## Perguntas frequentes
+
+**GEO substitui o SEO?**
+Não. GEO e SEO são complementares. O SEO otimiza para buscadores tradicionais; o GEO otimiza para modelos de linguagem. Uma estratégia completa precisa dos dois.
+
+**Quanto tempo leva para aparecer nas IAs?**
+Entre 60 e 90 dias para os primeiros sinais de melhora. Marcas com presença digital prévia tendem a ver resultados mais rápidos.
+
+**Minha empresa já tem SEO. Preciso de GEO também?**
+Sim. Uma marca bem ranqueada no Google pode ser completamente ignorada pelo ChatGPT. Os modelos usam critérios diferentes dos buscadores tradicionais.
+
+**Como são medidos os resultados?**
+Taxa de citação por modelo, share of voice em respostas, cobertura temática e evolução de autoridade percebida, com relatórios periódicos.
+
+## Contato
+
+Site: https://lp.narre.com.br
+Diagnóstico gratuito: https://lp.narre.com.br/#diagnostico
+Grupo: Growps (https://growps.com.br)

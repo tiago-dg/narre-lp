@@ -1,11 +1,796 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
+import logo from "../assets/logotipo_narre.svg?url";
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Narre — Seja recomendado pelas IAs">
+	<!-- ─── NAV ─────────────────────────────────────────────────────────────── -->
+	<header
+		class="sticky top-0 z-50 bg-obsidian/95 backdrop-blur border-b border-white/10"
+	>
+		<div
+			class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+		>
+			<img src={logo} alt="Narre" class="h-5 w-auto" />
+			<a
+				href="#diagnostico"
+				class="px-5 py-2.5 bg-brand-orange text-white text-sm font-semibold rounded-md hover:bg-brand-orange-dark transition-colors"
+			>
+				Diagnóstico gratuito
+			</a>
+		</div>
+	</header>
+
+	<!-- ─── SEÇÃO 01 — HERO ──────────────────────────────────────────────────── -->
+	<section class="bg-obsidian flex flex-col min-h-[calc(100vh-57px)]">
+		<div
+			class="flex-1 flex items-center justify-center text-center px-6 py-20 md:py-28"
+		>
+			<div class="max-w-3xl mx-auto space-y-7">
+				<h1
+					class="text-5xl md:text-6xl lg:text-7xl font-bold text-surface leading-[1.1] tracking-tight"
+				>
+					Faça você ou sua empresa ser<br />
+					<span class="text-brand-orange">recomendada por IAs</span>
+				</h1>
+				<p
+					class="text-surface/70 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed"
+				>
+					ChatGPT, Gemini, Perplexity, Claude e outros modelos estão
+					mudando como as pessoas encontram profissionais e empresas.
+					Saiba como aparecer nessas respostas.
+				</p>
+				<div
+					class="flex flex-col sm:flex-row gap-3 justify-center pt-2"
+				>
+					<a
+						href="#diagnostico"
+						class="px-7 py-3.5 bg-brand-orange text-white font-semibold rounded-md hover:bg-brand-orange-dark transition-colors"
+					>
+						Quero aparecer nas IAs
+					</a>
+					<a
+						href="#geo"
+						class="px-7 py-3.5 border border-white/30 text-surface font-medium rounded-md hover:border-white/60 transition-colors"
+					>
+						O que é GEO?
+					</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- pills -->
+		<div class="border-t border-white/10 px-6 py-6">
+			<div class="max-w-3xl mx-auto grid grid-cols-3 text-center">
+				<div class="px-4">
+					<p
+						class="text-brand-orange font-semibold text-sm uppercase tracking-widest"
+					>
+						GEO
+					</p>
+					<p class="text-surface/40 text-xs mt-1 hidden sm:block">
+						A nova fronteira do marketing
+					</p>
+				</div>
+				<div class="px-4 border-x border-white/10">
+					<p
+						class="text-brand-orange font-semibold text-sm uppercase tracking-widest"
+					>
+						IA
+					</p>
+					<p class="text-surface/40 text-xs mt-1 hidden sm:block">
+						Visibilidade em ChatGPT, Gemini e mais
+					</p>
+				</div>
+				<div class="px-4">
+					<p
+						class="text-brand-orange font-semibold text-sm uppercase tracking-widest"
+					>
+						Empresas
+					</p>
+					<p class="text-surface/40 text-xs mt-1 hidden sm:block">
+						Como ser recomendado organicamente
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 02 — POR QUE GEO IMPORTA AGORA ────────────────────────────── -->
+	<section class="bg-surface py-20 px-6">
+		<div class="max-w-3xl mx-auto">
+			<h2
+				class="text-3xl md:text-4xl font-semibold text-obsidian mb-3 leading-tight"
+			>
+				Por que GEO importa <span class="text-brand-orange">agora</span>
+			</h2>
+			<p class="text-graphite text-lg mb-8">Os números falam por si:</p>
+
+			<ul class="space-y-4 mb-10">
+				<li class="flex items-start gap-3">
+					<span
+						class="text-brand-orange font-bold text-lg leading-snug flex-shrink-0"
+						>→</span
+					>
+					<span class="text-carbon text-lg leading-snug"
+						>O ChatGPT recebe mais de <strong
+							>100 milhões de consultas</strong
+						> por dia</span
+					>
+				</li>
+				<li class="flex items-start gap-3">
+					<span
+						class="text-brand-orange font-bold text-lg leading-snug flex-shrink-0"
+						>→</span
+					>
+					<span class="text-carbon text-lg leading-snug"
+						>O Perplexity cresceu <strong>300% em usuários</strong> em
+						2025</span
+					>
+				</li>
+				<li class="flex items-start gap-3">
+					<span
+						class="text-brand-orange font-bold text-lg leading-snug flex-shrink-0"
+						>→</span
+					>
+					<span class="text-carbon text-lg leading-snug"
+						>Pesquisas com intenção comercial estão <strong
+							>migrando do Google para IAs conversacionais</strong
+						></span
+					>
+				</li>
+			</ul>
+
+			<blockquote
+				class="border-l-4 border-brand-orange bg-surface-muted rounded-r-xl px-6 py-6 mb-10"
+			>
+				<p class="text-obsidian text-lg leading-relaxed">
+					Quando alguém pergunta <em
+						>"qual é a melhor empresa do seu nichou ou melhor
+						profissional da sua área?"</em
+					>A IA não exibe apenas links: <strong
+						>ela recomenda nomes.</strong
+					>
+				</p>
+				<p class="text-carbon mt-4 font-medium">
+					Se o seu nome ou empresa não aparece, você perdeu o cliente
+					antes dele conhecer a sua marca ou serviço.
+				</p>
+			</blockquote>
+
+			<a
+				href="#diagnostico"
+				class="inline-flex px-7 py-3.5 bg-brand-orange text-white font-semibold rounded-md hover:bg-brand-orange-dark transition-colors"
+			>
+				Quero meu diagnóstico gratuito
+			</a>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 03 — COMO A IA DECIDE ─────────────────────────────────────── -->
+	<section class="bg-surface-subtle py-20 px-6">
+		<div class="max-w-2xl mx-auto text-center">
+			<h2
+				class="text-3xl md:text-4xl font-semibold text-obsidian mb-7 leading-tight"
+			>
+				Como a IA decide o que recomendar
+			</h2>
+			<p class="text-carbon text-lg leading-relaxed mb-5">
+				Os LLMs são treinados em enormes volumes de texto da internet.
+				Eles aprendem quais entidades: empresas, pessoas, conceitos,
+				são confiáveis, relevantes e frequentemente associadas a
+				determinados temas.
+			</p>
+			<p class="text-carbon text-lg leading-relaxed">
+				Isso significa que a visibilidade em IAs não é sorte: é
+				estratégia. E ela tem nome:
+				<strong class="text-brand-orange">GEO</strong>.
+			</p>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 04 — O QUE É GEO ──────────────────────────────────────────── -->
+	<section id="geo" class="bg-surface py-20 px-6">
+		<div class="max-w-2xl mx-auto">
+			<div class="bg-surface-muted rounded-2xl p-8 md:p-12">
+				<p
+					class="text-brand-orange font-medium uppercase tracking-widest text-xs mb-3"
+				>
+					Generative Engine Optimization
+				</p>
+				<h2
+					class="text-3xl md:text-4xl font-semibold text-obsidian mb-5 leading-tight"
+				>
+					O que é GEO?
+				</h2>
+				<p class="text-carbon text-lg leading-relaxed mb-5">
+					Generative Engine Optimization é o conjunto de estratégias
+					que fazem sua marca ser reconhecida, citada e recomendada
+					pelos modelos de linguagem.
+				</p>
+				<p class="text-carbon text-lg leading-relaxed">
+					É o SEO da era das IAs. A janela para entrar <strong
+						>está aberta agora.</strong
+					>
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 05 — PERGUNTA GATILHO ─────────────────────────────────────── -->
+	<section id="diagnostico" class="bg-obsidian py-24 px-6">
+		<div class="max-w-3xl mx-auto text-center">
+			<h2
+				class="text-4xl md:text-5xl font-bold text-surface leading-tight mb-6"
+			>
+				Sua empresa aparece quando alguém pergunta para uma IA?
+			</h2>
+			<p class="text-surface/65 text-lg md:text-xl leading-relaxed mb-3">
+				Teste agora: abra o ChatGPT e pergunte pela melhor empresa do
+				seu setor.
+				<br class="hidden sm:block" />O seu nome apareceu?
+			</p>
+			<p class="text-surface/65 text-lg md:text-xl mb-10">
+				Se não, é exatamente aqui que a Narre entra.
+			</p>
+			<a
+				href="#"
+				class="inline-flex px-8 py-4 bg-brand-orange text-white font-semibold text-lg rounded-md hover:bg-brand-orange-dark transition-colors"
+			>
+				Fazer diagnóstico gratuito
+			</a>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 06 — OS 3 PASSOS ───────────────────────────────────────────── -->
+	<section class="bg-surface py-20 px-6">
+		<div class="max-w-5xl mx-auto">
+			<div class="text-center mb-14">
+				<h2
+					class="text-3xl md:text-4xl font-semibold text-obsidian mb-3"
+				>
+					Nossa metodologia em 3 etapas
+				</h2>
+				<p class="text-graphite text-lg">
+					Um processo claro para construir sua presença nas IAs
+				</p>
+			</div>
+
+			<div class="grid md:grid-cols-3 gap-6">
+				<div
+					class="bg-surface-subtle rounded-xl p-8 border border-graphite/10"
+				>
+					<p
+						class="text-brand-orange text-6xl font-bold leading-none mb-5"
+					>
+						01
+					</p>
+					<h3 class="text-obsidian font-semibold text-xl mb-3">
+						Ser reconhecido
+					</h3>
+					<p class="text-graphite leading-relaxed">
+						Mapeamos como as IAs percebem (ou ignoram) sua marca
+						hoje. Identificamos lacunas de citação, autoridade e
+						associação temática.
+					</p>
+				</div>
+				<div
+					class="bg-surface-subtle rounded-xl p-8 border border-graphite/10"
+				>
+					<p
+						class="text-brand-orange text-6xl font-bold leading-none mb-5"
+					>
+						02
+					</p>
+					<h3 class="text-obsidian font-semibold text-xl mb-3">
+						Redirecionar a narrativa
+					</h3>
+					<p class="text-graphite leading-relaxed">
+						Construímos a narrativa que os modelos vão aprender:
+						conteúdo, posicionamento e sinais de autoridade que
+						fazem a IA te associar aos temas certos.
+					</p>
+				</div>
+				<div
+					class="bg-surface-subtle rounded-xl p-8 border border-graphite/10"
+				>
+					<p
+						class="text-brand-orange text-6xl font-bold leading-none mb-5"
+					>
+						03
+					</p>
+					<h3 class="text-obsidian font-semibold text-xl mb-3">
+						Aumentar a volumetria de citações
+					</h3>
+					<p class="text-graphite leading-relaxed">
+						Expandimos os pontos de contato: artigos, menções e
+						referências cruzadas, para que sua marca apareça com
+						mais frequência e consistência nas respostas das IAs.
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 07 — FERRAMENTAS & MÉTRICAS ───────────────────────────────── -->
+	<section class="bg-surface-subtle py-20 px-6">
+		<div class="max-w-4xl mx-auto">
+			<div class="md:flex md:gap-16 md:items-start mb-14">
+				<div class="md:w-1/2 mb-8 md:mb-0">
+					<p
+						class="text-brand-orange font-medium uppercase tracking-widest text-xs mb-3"
+					>
+						Nossa entrega
+					</p>
+					<h2
+						class="text-3xl md:text-4xl font-semibold text-obsidian mb-5 leading-tight"
+					>
+						Metodologia, serviço e inteligência do começo ao fim
+					</h2>
+					<p class="text-carbon text-lg leading-relaxed">
+						Desenvolvemos uma metodologia própria de GEO, da
+						estratégia à execução. Não entregamos apenas relatórios:
+						entregamos inteligência, posicionamento e o serviço
+						completo de indexação da sua marca nas IAs.
+					</p>
+				</div>
+				<div class="md:w-1/2 bg-brand-orange rounded-2xl p-7">
+					<p
+						class="text-white font-semibold text-sm uppercase tracking-widest mb-4"
+					>
+						E medimos tudo
+					</p>
+					<p class="text-white/90 text-base leading-relaxed">
+						Não trabalhamos com achismos. Temos ferramentas e
+						métricas próprias para acompanhar sua visibilidade nas
+						IAs: antes, durante e depois.
+					</p>
+				</div>
+			</div>
+
+			<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+				<div
+					class="bg-surface rounded-xl p-5 text-center border border-graphite/10"
+				>
+					<div class="w-9 h-9 mx-auto mb-3 text-brand-orange">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+						>
+							<rect x="3" y="12" width="4" height="9" rx="1"
+							></rect>
+							<rect x="10" y="7" width="4" height="14" rx="1"
+							></rect>
+							<rect x="17" y="3" width="4" height="18" rx="1"
+							></rect>
+						</svg>
+					</div>
+					<p class="text-obsidian font-medium text-sm leading-snug">
+						Taxa de citação por modelo
+					</p>
+				</div>
+				<div
+					class="bg-surface rounded-xl p-5 text-center border border-graphite/10"
+				>
+					<div class="w-9 h-9 mx-auto mb-3 text-brand-orange">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+						>
+							<path
+								d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"
+							></path>
+							<circle cx="12" cy="9" r="2.5"></circle>
+						</svg>
+					</div>
+					<p class="text-obsidian font-medium text-sm leading-snug">
+						Share of voice em respostas
+					</p>
+				</div>
+				<div
+					class="bg-surface rounded-xl p-5 text-center border border-graphite/10"
+				>
+					<div class="w-9 h-9 mx-auto mb-3 text-brand-orange">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+						>
+							<circle cx="12" cy="12" r="3"></circle>
+							<path d="M12 2v3m0 14v3M2 12h3m14 0h3"></path>
+							<path
+								d="m4.93 4.93 2.12 2.12m9.9 9.9 2.12 2.12M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12"
+							></path>
+						</svg>
+					</div>
+					<p class="text-obsidian font-medium text-sm leading-snug">
+						Cobertura temática
+					</p>
+				</div>
+				<div
+					class="bg-surface rounded-xl p-5 text-center border border-graphite/10"
+				>
+					<div class="w-9 h-9 mx-auto mb-3 text-brand-orange">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"
+							></polyline>
+							<polyline points="16 7 22 7 22 13"></polyline>
+						</svg>
+					</div>
+					<p class="text-obsidian font-medium text-sm leading-snug">
+						Evolução de autoridade percebida
+					</p>
+				</div>
+			</div>
+
+			<div class="text-center">
+				<a
+					href="#diagnostico"
+					class="inline-flex px-7 py-3.5 border-2 border-brand-orange text-brand-orange font-semibold rounded-md hover:bg-brand-orange hover:text-white transition-colors"
+				>
+					Ver como medimos e agendar conversa
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 08 — DIAGNÓSTICO DE CONTEÚDO ──────────────────────────────── -->
+	<section class="bg-surface-muted py-20 px-6">
+		<div class="max-w-3xl mx-auto">
+			<h2
+				class="text-3xl md:text-4xl font-semibold text-obsidian mb-6 leading-tight"
+			>
+				Seu conteúdo está trabalhando para você ou contra você?
+			</h2>
+			<p class="text-carbon text-lg leading-relaxed mb-8">
+				Como está o seu blog? O site? O YouTube? As redes sociais? O
+				conteúdo que você produz, em qualquer canal, está ajudando as
+				IAs a te reconhecerem como referência? Ou está invisível para os
+				modelos que seu cliente usa para decidir?
+			</p>
+
+			<ul class="space-y-3 mb-10">
+				<li
+					class="flex items-center gap-3 text-carbon font-medium text-lg"
+				>
+					<span
+						class="w-2 h-2 rounded-full bg-brand-orange flex-shrink-0"
+					></span>
+					Sua empresa tem autoridade nas IAs?
+				</li>
+				<li
+					class="flex items-center gap-3 text-carbon font-medium text-lg"
+				>
+					<span
+						class="w-2 h-2 rounded-full bg-brand-orange flex-shrink-0"
+					></span>
+					Seu conteúdo cita você como referência?
+				</li>
+				<li
+					class="flex items-center gap-3 text-carbon font-medium text-lg"
+				>
+					<span
+						class="w-2 h-2 rounded-full bg-brand-orange flex-shrink-0"
+					></span>
+					Os modelos associam sua marca ao seu nicho?
+				</li>
+			</ul>
+
+			<a
+				href="#diagnostico"
+				class="inline-flex px-7 py-3.5 bg-brand-orange text-white font-semibold rounded-md hover:bg-brand-orange-dark transition-colors"
+			>
+				Analisar meu conteúdo agora
+			</a>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 09 — CASES ─────────────────────────────────────────────────── -->
+	<section class="bg-obsidian py-20 px-6">
+		<div class="max-w-6xl mx-auto">
+			<h2
+				class="text-3xl md:text-4xl font-semibold text-surface text-center mb-12"
+			>
+				Quem já está aparecendo
+			</h2>
+
+			<div class="grid md:grid-cols-3 gap-6">
+				<div
+					class="border border-white/10 rounded-xl p-6 flex flex-col gap-4"
+				>
+					<p
+						class="text-brand-orange text-xs font-semibold uppercase tracking-widest"
+					>
+						Resultado Verificado
+					</p>
+					<h3
+						class="text-surface font-bold uppercase text-sm leading-snug"
+					>
+						ECID: De invisível para citada pelos principais modelos
+						de IA do mercado
+					</h3>
+					<p class="text-surface/55 text-sm leading-relaxed">
+						Implementação de infraestrutura semântica completa:
+						Schema Markup, construção de autoridade digital e
+						conteúdo com alta densidade de citação. A ECID passou a
+						ser encontrada pelos principais modelos de IA como
+						referência em seu segmento.
+					</p>
+				</div>
+				<div
+					class="border border-white/10 rounded-xl p-6 flex flex-col gap-4"
+				>
+					<p
+						class="text-brand-orange text-xs font-semibold uppercase tracking-widest"
+					>
+						Resultado Verificado
+					</p>
+					<h3
+						class="text-surface font-bold uppercase text-sm leading-snug"
+					>
+						Cruzeiro do Sul ABC: Como uma instituição de ensino
+						passou a ser citada pelo ChatGPT e Gemini
+					</h3>
+					<p class="text-surface/55 text-sm leading-relaxed">
+						Estratégia de GEO aplicada ao segmento educacional:
+						clusters de conteúdo, Schema Markup e construção de
+						autoridade digital. A instituição passou a ser
+						encontrada pelos principais modelos de IA em perguntas
+						sobre educação e formação acadêmica.
+					</p>
+				</div>
+				<div
+					class="border border-white/10 rounded-xl p-6 flex flex-col gap-4"
+				>
+					<p
+						class="text-brand-orange text-xs font-semibold uppercase tracking-widest"
+					>
+						Resultado Verificado
+					</p>
+					<h3
+						class="text-surface font-bold uppercase text-sm leading-snug"
+					>
+						Dra. Érica Avallone: Quando alguém pergunta ao ChatGPT
+						sobre direito de trânsito, ela aparece
+					</h3>
+					<p class="text-surface/55 text-sm leading-relaxed">
+						Construção de autoridade digital para advogada de
+						trânsito: presença estruturada, conteúdo jurídico
+						citável e sincronização de canais. A Dra. Érica Avallone
+						passou a ser encontrada pelos modelos de IA em buscas
+						sobre direito de trânsito.
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 10 — FAQ ────────────────────────────────────────────────────── -->
+	<section class="bg-obsidian border-t border-white/10 py-20 px-6">
+		<div class="max-w-3xl mx-auto">
+			<h2 class="text-3xl md:text-4xl font-semibold text-surface mb-10">
+				Perguntas frequentes
+			</h2>
+
+			<div class="divide-y divide-white/10">
+				<details class="group py-5">
+					<summary
+						class="flex items-center justify-between cursor-pointer gap-4"
+					>
+						<span
+							class="text-brand-orange font-semibold text-sm uppercase tracking-wide"
+							>O que é GEO (Generative Engine Optimization)?</span
+						>
+						<span
+							class="text-brand-orange text-2xl font-light flex-shrink-0 transition-transform duration-200 group-open:rotate-45"
+							>+</span
+						>
+					</summary>
+					<p
+						class="text-surface/65 text-base leading-relaxed mt-4 max-w-2xl"
+					>
+						GEO é o conjunto de estratégias que posiciona empresas,
+						marcas e profissionais como fontes citadas pelas IAs
+						generativas. Enquanto o SEO busca posição no Google, o
+						GEO busca ser a resposta que o ChatGPT, o Gemini, o
+						Perplexity ou o Claude entregam quando um usuário faz
+						uma pergunta relevante ao seu negócio.
+					</p>
+				</details>
+
+				<details class="group py-5">
+					<summary
+						class="flex items-center justify-between cursor-pointer gap-4"
+					>
+						<span
+							class="text-brand-orange font-semibold text-sm uppercase tracking-wide"
+							>Como fazer minha empresa aparecer no ChatGPT?</span
+						>
+						<span
+							class="text-brand-orange text-2xl font-light flex-shrink-0 transition-transform duration-200 group-open:rotate-45"
+							>+</span
+						>
+					</summary>
+					<p
+						class="text-surface/65 text-base leading-relaxed mt-4 max-w-2xl"
+					>
+						Para aparecer nas respostas do ChatGPT, Gemini,
+						Perplexity e Claude, sua empresa precisa de: (1)
+						conteúdo estruturado com definições diretas e citáveis,
+						(2) Schema Markup nas páginas principais, (3) presença
+						consistente em fontes que as IAs confiam: Wikidata,
+						LinkedIn e portais do setor; e (4) robots.txt que libera
+						GPTBot, PerplexityBot e ClaudeBot. Esse conjunto de
+						práticas é o que a Narre chama de GEO.
+					</p>
+				</details>
+
+				<details class="group py-5">
+					<summary
+						class="flex items-center justify-between cursor-pointer gap-4"
+					>
+						<span
+							class="text-brand-orange font-semibold text-sm uppercase tracking-wide"
+							>GEO e SEO são a mesma coisa?</span
+						>
+						<span
+							class="text-brand-orange text-2xl font-light flex-shrink-0 transition-transform duration-200 group-open:rotate-45"
+							>+</span
+						>
+					</summary>
+					<p
+						class="text-surface/65 text-base leading-relaxed mt-4 max-w-2xl"
+					>
+						Não. SEO otimiza para mecanismos de busca como o Google,
+						buscando posições no ranking. GEO otimiza para IAs
+						generativas como ChatGPT, Gemini e Perplexity, buscando
+						ser a fonte citada nas respostas. Um bom SEO técnico é
+						pré-requisito para o GEO, mas GEO exige estratégias
+						adicionais: conteúdo citável, presença multicanal e
+						consistência entre todos os canais.
+					</p>
+				</details>
+
+				<details class="group py-5">
+					<summary
+						class="flex items-center justify-between cursor-pointer gap-4"
+					>
+						<span
+							class="text-brand-orange font-semibold text-sm uppercase tracking-wide"
+							>Quanto tempo para aparecer nas respostas das IAs?</span
+						>
+						<span
+							class="text-brand-orange text-2xl font-light flex-shrink-0 transition-transform duration-200 group-open:rotate-45"
+							>+</span
+						>
+					</summary>
+					<p
+						class="text-surface/65 text-base leading-relaxed mt-4 max-w-2xl"
+					>
+						Os primeiros sinais variam conforme o setor, a
+						competitividade do nicho e o estado atual da presença
+						digital. Plataformas que rastreiam em tempo real
+						respondem mais rápido do que modelos cujos dados de
+						treino têm ciclos mais longos. A Narre prioriza as
+						plataformas de resposta mais ágil no início de cada
+						estratégia.
+					</p>
+				</details>
+
+				<details class="group py-5">
+					<summary
+						class="flex items-center justify-between cursor-pointer gap-4"
+					>
+						<span
+							class="text-brand-orange font-semibold text-sm uppercase tracking-wide"
+							>A IA fala sobre a sua empresa da forma correta?</span
+						>
+						<span
+							class="text-brand-orange text-2xl font-light flex-shrink-0 transition-transform duration-200 group-open:rotate-45"
+							>+</span
+						>
+					</summary>
+					<p
+						class="text-surface/65 text-base leading-relaxed mt-4 max-w-2xl"
+					>
+						As IAs podem inventar informações sobre sua empresa:
+						dados de faturamento incorretos, cargos que não existem,
+						serviços que você não oferece. Isso acontece quando a IA
+						não encontra informações verificáveis suficientes e
+						preenche as lacunas com inferências. O NARRE SCAN audita
+						exatamente o que cada IA diz sobre sua empresa e
+						identifica erros factuais, omissões e alucinações.
+					</p>
+				</details>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 11 — SOBRE A NARRE ─────────────────────────────────────────── -->
+	<section class="bg-surface-subtle py-20 px-6">
+		<div class="max-w-3xl mx-auto">
+			<h2
+				class="text-3xl md:text-4xl font-semibold text-obsidian mb-6 leading-tight"
+			>
+				Quem está por trás da Narre
+			</h2>
+			<p class="text-carbon text-lg leading-relaxed mb-5">
+				A Narre é uma empresa do grupo <strong>Growps</strong>, há mais de
+				20 anos atuando em projetos digitais e atendendo marcas como
+				<strong
+					>Santander, TIM, Crefisa, Electrolux, Azul, MasterCard,
+					Citroën e Renault</strong
+				>.
+			</p>
+			<p class="text-carbon text-lg leading-relaxed mb-10">
+				Desde 2023, montamos um time especializado em GEO: estrategistas
+				de conteúdo, especialistas em LLMs e analistas de visibilidade,
+				todos com um único objetivo: fazer sua marca aparecer onde seu
+				cliente está buscando.
+			</p>
+			<a
+				href="#diagnostico"
+				class="inline-flex px-7 py-3.5 border-2 border-brand-orange text-brand-orange font-semibold rounded-md hover:bg-brand-orange hover:text-white transition-colors"
+			>
+				Conhecer o time e agendar diagnóstico
+			</a>
+		</div>
+	</section>
+
+	<!-- ─── SEÇÃO 12 — CTA FINAL ──────────────────────────────────────────────── -->
+	<section class="bg-obsidian py-24 px-6">
+		<div class="max-w-3xl mx-auto text-center">
+			<h2
+				class="text-4xl md:text-5xl font-bold text-surface leading-tight mb-6"
+			>
+				Sua narrativa precisa ser contada pelas IAs
+			</h2>
+			<p class="text-surface/65 text-lg md:text-xl leading-relaxed mb-10">
+				Cada dia sem estratégia de GEO é um dia que seus concorrentes
+				ganham visibilidade que você perdeu. Comece com um diagnóstico
+				gratuito, sem compromisso.
+			</p>
+			<div class="flex flex-col sm:flex-row gap-4 justify-center">
+				<a
+					href="#"
+					class="px-8 py-4 bg-brand-orange text-white font-semibold text-lg rounded-md hover:bg-brand-orange-dark transition-colors"
+				>
+					Quero meu diagnóstico gratuito
+				</a>
+				<a
+					href="#"
+					class="px-8 py-4 border border-white/30 text-surface font-semibold text-lg rounded-md hover:border-white/60 transition-colors"
+				>
+					Falar com especialista
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── FOOTER ────────────────────────────────────────────────────────────── -->
+	<footer class="bg-obsidian border-t border-white/10 px-6 py-8">
+		<div
+			class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4"
+		>
+			<img src={logo} alt="Narre" class="h-4 w-auto opacity-60" />
+			<p class="text-surface/30 text-sm">
+				© {new Date().getFullYear()} Narre. Todos os direitos reservados.
+			</p>
+		</div>
+	</footer>
 </Layout>

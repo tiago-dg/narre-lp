@@ -1,23 +1,178 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
+---
+import '../styles/global.css';
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
+const {
+  title       = 'Narre — Seja recomendado pelas IAs',
+  description = 'Narre é uma agência especializada em GEO (Generative Engine Optimization): a estratégia que faz empresas e profissionais serem citados e recomendados por ChatGPT, Gemini, Perplexity e Claude.',
+  canonical   = 'https://lp.narre.com.br/',
+} = Astro.props;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lp.narre.com.br/#organization",
+      "name": "Narre",
+      "url": "https://lp.narre.com.br",
+      "description": "Agência especializada em GEO (Generative Engine Optimization) — estratégias para fazer marcas serem reconhecidas, citadas e recomendadas por modelos de linguagem como ChatGPT, Gemini, Perplexity e Claude.",
+      "foundingDate": "2023",
+      "inLanguage": "pt-BR",
+      "areaServed": "BR",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Growps",
+        "description": "Grupo digital com mais de 20 anos de atuação em projetos digitais no Brasil.",
+        "knowsAbout": ["Marketing Digital", "Projetos Digitais", "Tecnologia"]
+      },
+      "knowsAbout": [
+        "Generative Engine Optimization",
+        "GEO",
+        "Large Language Models",
+        "LLMs",
+        "Inteligência Artificial Generativa",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity",
+        "Visibilidade em IAs",
+        "Marketing Digital"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lp.narre.com.br/#website",
+      "url": "https://lp.narre.com.br",
+      "name": "Narre",
+      "description": "Seja recomendado pelas IAs",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://lp.narre.com.br/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lp.narre.com.br/#webpage",
+      "url": "https://lp.narre.com.br",
+      "name": "Narre — Seja recomendado pelas IAs",
+      "description": "Faça você ou sua empresa ser recomendada por ChatGPT, Gemini, Perplexity e Claude. GEO (Generative Engine Optimization) é a estratégia para aparecer nas respostas das IAs.",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://lp.narre.com.br/#website" },
+      "about": { "@id": "https://lp.narre.com.br/#organization" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://lp.narre.com.br/#service-geo",
+      "name": "GEO — Generative Engine Optimization",
+      "description": "Serviço completo de indexação e posicionamento de marcas nos principais modelos de linguagem: ChatGPT, Gemini, Perplexity, Claude e outros. Inclui diagnóstico, estratégia, execução e métricas.",
+      "provider": { "@id": "https://lp.narre.com.br/#organization" },
+      "serviceType": "Generative Engine Optimization",
+      "areaServed": "BR",
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://lp.narre.com.br/#diagnostico",
+        "serviceType": "Diagnóstico gratuito"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de GEO",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico de visibilidade nas IAs (NARRE SCAN)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mapeamento de percepção da marca pelos modelos" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Construção de narrativa e posicionamento para LLMs" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Expansão de volumetria de citações" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Métricas e monitoramento de presença nas IAs" } }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lp.narre.com.br/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "GEO substitui o SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. GEO e SEO são complementares. O SEO otimiza para motores de busca tradicionais como Google e Bing. O GEO otimiza para modelos de linguagem como ChatGPT, Gemini e Perplexity. Hoje, uma estratégia completa precisa dos dois."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva para aparecer nas IAs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do estágio atual da sua marca e do modelo em questão. Em geral, os primeiros sinais de melhora aparecem entre 60 e 90 dias. Marcas com mais presença digital prévia tendem a ver resultados mais rápidos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Minha empresa já tem SEO. Preciso de GEO também?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Ter bom SEO ajuda, mas não garante presença nas IAs. Os modelos de linguagem usam critérios diferentes dos buscadores tradicionais. Uma marca bem ranqueada no Google pode ser completamente ignorada pelo ChatGPT — e vice-versa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como vocês medem os resultados de GEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usamos ferramentas e metodologias próprias para monitorar a presença da sua marca nas IAs: taxa de citação por modelo, share of voice em respostas, cobertura temática e evolução de autoridade percebida, com relatórios periódicos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é o NARRE SCAN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É a ferramenta proprietária de auditoria da Narre. Ela consulta os principais modelos de linguagem com perguntas do seu setor, registra o que cada IA diz sobre sua marca e identifica erros factuais, omissões e alucinações. É o ponto de partida de qualquer diagnóstico."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- SEO base -->
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Narre — Growps" />
+    <meta name="keywords" content="GEO, Generative Engine Optimization, visibilidade em IAs, ChatGPT, Gemini, Perplexity, Claude, ser recomendado por IA, agência GEO, marketing IA" />
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:url"         content={canonical} />
+    <meta property="og:site_name"   content="Narre" />
+    <meta property="og:title"       content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale"      content="pt_BR" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- JSON-LD Structured Data -->
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
